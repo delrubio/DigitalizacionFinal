@@ -1,0 +1,688 @@
+:root {
+    --primary: #C76B4C;
+    --light-bg: #F4F0E6;
+    --dark-text: #5A6B4F;
+    --white: #FFFFFF;
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    color: var(--dark-text);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark-text);
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: var(--dark-text) !important;
+    font-weight: 700;
+}
+
+.nav-link {
+    color: var(--dark-text) !important;
+    margin: 0 0.8rem;
+    font-weight: 500;
+    transition: var(--transition);
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--primary);
+    transition: var(--transition);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+.nav-link:hover {
+    color: var(--primary) !important;
+}
+
+.btn-cta {
+    background-color: var(--primary);
+    border: none;
+    color: var(--white);
+    padding: 14px 40px;
+    font-size: 1.2rem;
+    border-radius: 30px;
+    transition: var(--transition);
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 15px rgba(199, 107, 76, 0.3);
+}
+
+.btn-cta:hover {
+    background-color: #b05a3d;
+    color: var(--white);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(199, 107, 76, 0.4);
+}
+
+.footer {
+    background-color: var(--dark-text);
+    color: var(--white);
+    padding: 2.2rem 0 1rem;
+    border-top: 4px solid var(--primary);
+}
+
+.footer a {
+    color: var(--white);
+    transition: var(--transition);
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: var(--primary);
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.6rem;
+}
+
+.footer-logo {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.footer-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    margin: 0;
+    color: var(--white);
+}
+
+.footer-text {
+    margin: 0;
+    opacity: 0.9;
+}
+
+.footer-heading {
+    color: var(--white);
+    font-size: 1rem;
+    margin-bottom: 0.7rem;
+}
+
+.footer-links,
+.footer-social {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-links li,
+.footer-social li {
+    margin-bottom: 0.45rem;
+}
+
+.footer-social a i {
+    width: 18px;
+    margin-right: 0.45rem;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    margin-top: 1.4rem;
+    padding-top: 0.9rem;
+    font-size: 0.95rem;
+    opacity: 0.92;
+}
+
+.map {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* HOME PAGE */
+.home-page {
+    overflow-x: hidden;
+}
+
+.home-page .navbar {
+    padding: 1.2rem 0;
+    transition: var(--transition);
+    background: transparent !important;
+}
+
+.home-page .navbar.scrolled {
+    background-color: var(--white) !important;
+    padding: 0.7rem 0;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+}
+
+.hero {
+    height: 100vh;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)),
+        url('https://multimedia.comunitatvalenciana.com/4C27228FE0A64975AD83CB401425F6D8/img/9482D262E14E469D9B1607820395B3CD/3.jpg?responsive') center/cover no-repeat;
+    color: var(--white);
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    animation: fadeIn 1s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1.8rem;
+    color: var(--white);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.tours {
+    background-color: var(--light-bg);
+    padding: 5rem 0;
+}
+
+.carousel-title {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.carousel-item {
+    height: 600px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.carousel-item img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+
+.carousel-caption {
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 10px;
+    padding: 25px;
+    bottom: 20%;
+    max-width: 80%;
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.carousel-caption h3 {
+    color: var(--primary);
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    text-shadow: none;
+}
+
+.route-caption-paragraph {
+    color: var(--dark-text);
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 5%;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: var(--primary);
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    background-size: 20px;
+}
+
+.carousel-indicators {
+    bottom: 30px;
+}
+
+.carousel-indicators [data-bs-target] {
+    background-color: var(--primary);
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    opacity: 0.6;
+}
+
+.carousel-indicators .active {
+    opacity: 1;
+    background-color: var(--primary);
+}
+
+.about {
+    padding: 5rem 0;
+    background-color: var(--light-bg);
+}
+
+.about-content {
+    max-width: 600px;
+}
+
+.about-img {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    transition: var(--transition);
+}
+
+.about-img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.team {
+    padding: 5rem 0;
+    background-color: var(--white);
+}
+
+.team-intro,
+.team-stats {
+    background-color: var(--light-bg);
+    border-radius: 12px;
+    padding: 2rem;
+    height: 100%;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.team-list {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 1rem;
+}
+
+.team-list li {
+    display: flex;
+    gap: 0.7rem;
+    margin-bottom: 0.9rem;
+    align-items: flex-start;
+}
+
+.team-list i {
+    color: var(--primary);
+    margin-top: 0.2rem;
+}
+
+.team-stats h3 {
+    margin-bottom: 1.2rem;
+}
+
+.stat-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.stat-card {
+    background-color: var(--white);
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: center;
+    border: 1px solid rgba(90, 107, 79, 0.12);
+}
+
+.stat-number {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.9rem;
+    color: var(--primary);
+    line-height: 1;
+    margin-bottom: 0.4rem;
+}
+
+.stat-label {
+    font-size: 0.95rem;
+}
+
+.contact {
+    padding: 5rem 0;
+}
+
+.contact-form .form-control {
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 12px 18px;
+    margin-bottom: 20px;
+    transition: var(--transition);
+}
+
+.contact-form .form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 0.25rem rgba(199, 107, 76, 0.2);
+}
+
+.contact-info {
+    background-color: var(--light-bg);
+    border-radius: 12px;
+    padding: 2rem;
+    height: 100%;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.contact-info p {
+    margin-bottom: 1.2rem;
+    display: flex;
+    align-items: flex-start;
+}
+
+.contact-info i {
+    color: var(--primary);
+    font-size: 1.3rem;
+    margin-right: 15px;
+    min-width: 25px;
+    margin-top: 4px;
+}
+
+.home-page .map {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    height: 280px;
+    margin-top: 1.5rem;
+}
+
+.social-icons a {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.social-icons a:hover {
+    background: var(--primary);
+    transform: translateY(-3px);
+}
+
+/* CONTACT PAGE */
+.contact-page {
+    background-color: var(--light-bg);
+}
+
+.contact-page .navbar,
+.rutas-page .navbar {
+    background-color: var(--white);
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+    padding: 0.8rem 0;
+}
+
+.page-hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.4)),
+        url('https://www.barcelo.com/guia-turismo/wp-content/uploads/isla-de-tabarca.jpg') center/cover no-repeat;
+    color: var(--white);
+    padding: 6rem 0 4rem;
+    text-align: center;
+}
+
+.page-hero h1 {
+    color: var(--white);
+    font-size: 2.8rem;
+    margin-bottom: 0.8rem;
+}
+
+.contact-section {
+    padding: 4rem 0;
+}
+
+.card-soft {
+    background: var(--white);
+    border-radius: 14px;
+    padding: 2rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    height: 100%;
+}
+
+.contact-page .form-control {
+    border: 2px solid #e4e4e4;
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+}
+
+.contact-page .form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 0.2rem rgba(199, 107, 76, 0.2);
+}
+
+.contact-page .btn-cta,
+.rutas-page .btn-cta {
+    padding: 12px 24px;
+    font-size: 1rem;
+    letter-spacing: 0;
+    box-shadow: none;
+}
+
+.contact-page .btn-cta:hover,
+.rutas-page .btn-cta:hover {
+    transform: none;
+}
+
+.contact-page .contact-info p {
+    margin-bottom: 1rem;
+}
+
+.contact-page .contact-info i {
+    margin-right: 0.8rem;
+    margin-top: 0.25rem;
+    min-width: 18px;
+    font-size: 1rem;
+}
+
+.contact-page .map {
+    height: 300px;
+    margin-top: 1.2rem;
+}
+
+/* RUTAS PAGE */
+.rutas-page {
+    background: var(--light-bg);
+}
+
+.hero-rutas {
+    background: linear-gradient(rgba(0, 0, 0, 0.38), rgba(0, 0, 0, 0.45)),
+        url('https://www.montiboli.com/assets/uploads/gallery/proposals/villajoyosa-esta-de-moda/villajoyosa-esta-de-moda-3.jpg') center/cover no-repeat;
+    color: var(--white);
+    padding: 7rem 0 5rem;
+    text-align: center;
+}
+
+.hero-rutas h1 {
+    color: var(--white);
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-rutas p {
+    max-width: 760px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+
+.services {
+    padding: 4rem 0;
+}
+
+.service-card {
+    background: var(--white);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    height: 100%;
+    transition: var(--transition);
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.service-body {
+    padding: 1.3rem;
+}
+
+.tag {
+    display: inline-block;
+    background: rgba(199, 107, 76, 0.14);
+    color: var(--primary);
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 0.7rem;
+}
+
+.examples {
+    padding: 0 0 4rem;
+}
+
+.example-box {
+    background: var(--white);
+    border-left: 4px solid var(--primary);
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+@media (max-width: 992px) {
+    .carousel-item {
+        height: 450px;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        height: 90vh;
+    }
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .carousel-item {
+        height: 350px;
+    }
+
+    .carousel-caption {
+        bottom: 15%;
+        padding: 15px;
+    }
+
+    .carousel-caption h3 {
+        font-size: 1.8rem;
+    }
+
+    .navbar-brand {
+        font-size: 1.5rem;
+    }
+
+    .btn-cta {
+        padding: 12px 30px;
+        font-size: 1rem;
+    }
+
+    .page-hero h1 {
+        font-size: 2.1rem;
+    }
+
+    .hero-rutas h1 {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .carousel-item {
+        height: 300px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+        line-height: 1.3;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .contact-info {
+        margin-top: 2rem;
+    }
+
+    .stat-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 992px) {
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 1.2rem;
+    }
+}

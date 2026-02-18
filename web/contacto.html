@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacto | Ruta y Memoria S.L.">
+    <title>Contacto | Ruta y Memoria</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="contact-page">
+    <!-- Header / Menú principal -->
+    <header>
+        <nav class="navbar navbar-expand-lg sticky-top">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">Ruta y Memoria</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Mostrar menú de navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#" aria-disabled="true">Quiénes Somos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="rutas.html">Rutas</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#" aria-disabled="true">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero de página -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Contacto</h1>
+            <p>Estamos aquí para ayudarte a planificar tu próxima ruta cultural.</p>
+        </div>
+    </section>
+
+    <!-- Sección de contacto -->
+    <main class="contact-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card-soft">
+                        <h2 class="mb-4">Envíanos un mensaje</h2>
+                        <form>
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Nombre</label>
+                                <input type="text" id="name" class="form-control" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" id="email" class="form-control" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="message" class="form-label">Mensaje</label>
+                                <textarea id="message" class="form-control" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-cta w-100">Enviar mensaje</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="card-soft contact-info">
+                        <h3 class="mb-4">Datos de contacto</h3>
+                        <p><i class="fas fa-phone"></i>+34 965 123 456</p>
+                        <p><i class="fas fa-envelope"></i>info@rutaymemoria.es</p>
+                        <p><i class="fas fa-location-dot"></i>C/ San Fernando, 28, 03001 Alicante</p>
+                        <p><i class="fas fa-clock"></i>Lunes a sábado, de 9:00 a 20:00</p>
+
+                        <div class="map">
+                            <iframe
+                                src="https://www.google.com/maps?q=Alicante%20Centro&output=embed"
+                                loading="lazy" allowfullscreen title="Mapa de ubicación de Ruta y Memoria en Alicante"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="footer-fragment"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
+    <script src="footer-loader.js"></script>
+</body>
+
+</html>

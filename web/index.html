@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Ruta y Memoria S.L. - Experiencias turísticas culturales únicas en entornos históricos">
+    <title>Ruta y Memoria - Turismo Cultural con Historia</title>
+
+    <!-- Google Fonts: Playfair Display para títulos, Lato para cuerpo -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS (CDN) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome para iconos (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="home-page">
+    <!-- HEADER CON NAVBAR STICKY -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+            <div class="container">
+                <!-- Logotipo con tipografía elegante -->
+                <a class="navbar-brand" href="#">Ruta y Memoria</a>
+
+                <!-- Botón para menú móvil -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menú de navegación -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#" aria-disabled="true">Quiénes Somos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="rutas.html">Rutas</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#" aria-disabled="true">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION - SECCIÓN PRINCIPAL CON LLAMADA A LA ACCIÓN -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>Descubre la historia que no sale en los libros</h1>
+            <a href="contacto.html" class="btn btn-primary btn-cta">Reserva tu ruta</a>
+        </div>
+    </section>
+
+    <!-- SECCIÓN CARRUSEL DE RUTAS DESTACADAS -->
+    <section id="tours" class="tours">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="carousel-title">
+                        <h2 class="section-title">Nuestras Rutas Más Populares</h2>
+                    </div>
+
+                    <!-- Carrusel Bootstrap personalizado -->
+                    <div id="toursCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <!-- Primer elemento del carrusel -->
+                            <div class="carousel-item active">
+                                <img src="https://media.sailwiz.com/0b6f459181a/Tabarca.-Qu%C3%A9-ver-en-la-isla-y-como-llegar-en-barco.jpg" class="d-block w-100"
+                                    alt="Rutas Nocturnas">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h3>Rutas Nocturnas</h3>
+                                    <p class="route-caption-paragraph">Descubre los secretos que solo revela la luna sobre los monumentos históricos</p>
+                                </div>
+                            </div>
+
+                            <!-- Segundo elemento del carrusel -->
+                            <div class="carousel-item">
+                                <img src="https://content.r9cdn.net/rimg/dimg/ff/f5/9ec1ad02-city-41315-162b5074908.jpg?crop=true&width=1020&height=498"
+                                    class="d-block w-100" alt="Casco Histórico">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h3>Casco Histórico</h3>
+                                    <p class="route-caption-paragraph">Recorridos guiados por los barrios más antiguos con historias fascinantes</p>
+                                </div>
+                            </div>
+
+                            <!-- Tercer elemento del carrusel -->
+                            <div class="carousel-item">
+                                <img src="https://www.hoteldonpancho.es/wp-content/uploads/2024/11/forat-de-bernia.jpg"
+                                    class="d-block w-100" alt="Leyendas">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h3>Leyendas Urbanas</h3>
+                                    <p class="route-caption-paragraph">Historias transmitidas de generación en generación por los habitantes locales</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Controles del carrusel -->
+                        <button class="carousel-control-prev" type="button" data-bs-target="#toursCarousel"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#toursCarousel"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+
+                        <!-- Indicadores del carrusel -->
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#toursCarousel" data-bs-slide-to="0" class="active"
+                                aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#toursCarousel" data-bs-slide-to="1"
+                                aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#toursCarousel" data-bs-slide-to="2"
+                                aria-label="Slide 3"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN QUIÉNES SOMOS - SOBRE LA EMPRESA -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Texto descriptivo -->
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <h2>Quiénes Somos</h2>
+                        <p>Ruta y Memoria es una empresa familiar dedicada a crear experiencias culturales a pie en
+                            Alicante, conectando patrimonio, tradición y turismo responsable.</p>
+                        <p>En esta portada te mostramos una visión general de nuestra propuesta. Para ver el catálogo
+                            completo, accede a la página específica de rutas.</p>
+                        <a href="rutas.html" class="btn btn-primary btn-cta mt-3">Ver todas las rutas</a>
+                    </div>
+                </div>
+
+                <!-- Imagen representativa -->
+                <div class="col-lg-6 mt-4 mt-lg-0">
+                    <img src="https://estaticos-cdn.prensaiberica.es/clip/e4d90f51-8b86-4f04-847e-5877567d23d8_16-9-discover-aspect-ratio_default_0.jpg"
+                        alt="Guía turístico explicando historia local" class="img-fluid about-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN EQUIPO - INFORMACIÓN RELEVANTE DE TRABAJADORES -->
+    <section id="team" class="team">
+        <div class="container">
+            <div class="row g-4 align-items-stretch">
+                <div class="col-lg-6">
+                    <div class="team-intro">
+                        <h2>Nuestro Equipo</h2>
+                        <p>Somos 9 profesionales que coordinan rutas culturales durante todo el año, combinando
+                            atención al cliente, organización y guía patrimonial especializada.</p>
+                        <ul class="team-list">
+                            <li><i class="fas fa-user-tie"></i> 1 gerente y coordinador de actividades</li>
+                            <li><i class="fas fa-clipboard-list"></i> 1 responsable administrativo</li>
+                            <li><i class="fas fa-person-walking"></i> 5 guías culturales colaboradores</li>
+                            <li><i class="fas fa-headset"></i> 2 personas de apoyo logístico y atención al cliente</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="team-stats">
+                        <h3>Datos clave del equipo</h3>
+                        <div class="stat-grid">
+                            <div class="stat-card">
+                                <span class="stat-number">9</span>
+                                <span class="stat-label">Personas en plantilla</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number">4</span>
+                                <span class="stat-label">Tipos de rutas temáticas</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number">2002</span>
+                                <span class="stat-label">Año de inicio del proyecto</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-number">6/7</span>
+                                <span class="stat-label">Días de actividad semanal</span>
+                            </div>
+                        </div>
+                        <a href="contacto.html" class="btn btn-primary btn-cta mt-4">Ir a contacto</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="footer-fragment"></div>
+
+    <!-- BOOTSTRAP JS Y POPPER (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
+    <script src="footer-loader.js"></script>
+
+    <!-- JAVASCRIPT PERSONALIZADO -->
+    <script>
+        // Efecto de scroll para el navbar
+        document.addEventListener('scroll', function () {
+            const navbar = document.querySelector('.navbar');
+            navbar.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // Smooth scrolling para enlaces internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+
+                    // Cerrar menú móvil si está abierto
+                    const navbarCollapse = document.querySelector('.navbar-collapse');
+                    if (navbarCollapse.classList.contains('show')) {
+                        new bootstrap.Collapse(navbarCollapse);
+                    }
+                }
+            });
+        });
+
+        // Inicializar el carrusel automáticamente
+        document.addEventListener('DOMContentLoaded', function () {
+            const carousel = new bootstrap.Carousel('#toursCarousel', {
+                interval: 5000,
+                ride: 'carousel'
+            });
+        });
+    </script>
+</body>
+
+</html>
